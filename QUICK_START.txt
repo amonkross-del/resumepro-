@@ -1,0 +1,34 @@
+========================================
+   ResuPro+ - QUICK START GUIDE
+========================================
+
+🎯 GET YOUR SITE LIVE IN 3 STEPS:
+
+STEP 1: UPLOAD TO VERCEL
+→ Go to vercel.com
+→ Sign up (free)
+→ Click "Add New Project"
+→ Drag and drop THIS ENTIRE FOLDER
+→ Click "Deploy"
+→ Wait 2-3 minutes
+
+STEP 2: ADD YOUR API KEY
+→ In Vercel, go to Settings → Environment Variables
+→ Add new variable:
+   Name: VITE_ANTHROPIC_API_KEY
+   Value: [Your Anthropic API key from console.anthropic.com]
+→ Click "Save"
+→ Go to Deployments → Click "Redeploy"
+
+STEP 3: UPDATE STRIPE SUCCESS URLS
+→ In Stripe Dashboard, edit your payment links
+→ Set success URL to: https://your-vercel-url.vercel.app/?payment=success
+→ Set cancel URL to: https://your-vercel-url.vercel.app/?payment=cancelled
+
+✅ DONE! Your site is live!
+
+📖 For detailed instructions, open: DEPLOYMENT_CHECKLIST.md
+
+💡 Test card for Stripe: 4242 4242 4242 4242
+
+🎉 You're ready to start making money!
